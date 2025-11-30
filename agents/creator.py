@@ -8,7 +8,7 @@ from prompts.creating import creating_prompt_template
 class CreatorAgent:
     def __init__(self, api_key):
         self.client = genai.Client(api_key=api_key)
-        self.model = "gemini-2.0-flash-preview-image-generation"
+        self.model = "gemini-2.5-flash-image"
         self.name = "CreatorAgent"
     
     def get_name(self):
